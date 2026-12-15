@@ -8,8 +8,10 @@
 ## Build generated
 build/
 clang/
+dist/
 DerivedData
 wdaBuild/
+wdaBuild-custom/
 
 ## Various settings
 *.pbxuser
